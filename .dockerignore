@@ -1,0 +1,23 @@
+# Frontend
+node_modules
+dist
+coverage
+.vite
+
+# Elixir server build artifacts
+server/_build
+server/deps
+server/cover
+server/doc
+server/tmp
+server/.elixir_ls
+
+# VCS / editor
+.git
+.github
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
